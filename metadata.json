@@ -1,0 +1,6 @@
+{
+  "name": "DataSaver v1.0",
+  "description": "Precision desktop resource manager, RAM controller, monthly quota guard, DNS sinkhole, and MV3 companion console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
